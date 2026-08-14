@@ -13,6 +13,7 @@
 | 技能名称 | 描述 | 状态 |
 |---------|------|------|
 | [yzj-form-parser](./skills/yzj-form-parser/) | 云之家表单数据解析与构建技能，支持推送数据解析和审批发起数据构建 | ✅ 可用 |
+| [agents-symlink-manager](./skills/agents-symlink-manager/) | 为 AGENTS.md 配置文件创建符号链接到多个 AI 工具目录，实现一处修改、多处生效的配置同步 | ✅ 可用 |
 
 ## 🚀 使用方法
 
@@ -55,6 +56,8 @@ leyfung_skills/
     │   ├── SKILL.md    # 技能定义
     │   ├── README.md   # 技能说明
     │   └── references/ # 参考文档
+    ├── agents-symlink-manager/
+    │   └── SKILL.md    # 技能定义
     └── your-new-skill/
         ├── SKILL.md
         └── README.md
