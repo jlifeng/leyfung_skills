@@ -49,6 +49,7 @@ description: 为 AGENTS.md 配置文件创建符号链接到多个工具目录�
 | `.pi/agent/` | `AGENTS.md` | Pi Agent | AI 助手 |
 | `.zcode/` | `AGENTS.md` | ZCode | 代码编辑器 |
 | `.claude/` | `CLAUDE.md` | Claude | AI 助手（重命名） |
+| `.dsh/` | `AGENTS.md` | DSH | AI 助手 |
 
 ---
 
@@ -162,8 +163,10 @@ $Targets = @(
     @{Path = "$env:USERPROFILE\.codex\AGENTS.md"; Name = "AGENTS.md"; Tool = "Codex"},
     @{Path = "$env:USERPROFILE\.pi\agent\AGENTS.md"; Name = "AGENTS.md"; Tool = "Pi Agent"},
     @{Path = "$env:USERPROFILE\.zcode\AGENTS.md"; Name = "AGENTS.md"; Tool = "ZCode"},
-    @{Path = "$env:USERPROFILE\.claude\CLAUDE.md"; Name = "CLAUDE.md"; Tool = "Claude"}
+    @{Path = "$env:USERPROFILE\.claude\CLAUDE.md"; Name = "CLAUDE.md"; Tool = "Claude"},
+    @{Path = "$env:USERPROFILE\.dsh\AGENTS.md"; Name = "AGENTS.md"; Tool = "DSH"}
 )
+
 
 $SuccessCount = 0
 $SkipCount = 0
@@ -280,7 +283,9 @@ declare -A TARGETS=(
     ["$HOME/.pi/agent/AGENTS.md"]="Pi Agent"
     ["$HOME/.zcode/AGENTS.md"]="ZCode"
     ["$HOME/.claude/CLAUDE.md"]="Claude"
+    ["$HOME/.dsh/AGENTS.md"]="DSH"
 )
+
 
 SUCCESS_COUNT=0
 SKIP_COUNT=0
@@ -398,9 +403,10 @@ echo "✨ 完成！现在所有工具都共享同一个 AGENTS.md 配置文件�
 ✅ [Pi Agent] 创建成功: C:\Users\lifeng\.pi\agent\AGENTS.md
 ✅ [ZCode] 创建成功: C:\Users\lifeng\.zcode\AGENTS.md
 ✅ [Claude] 创建成功: C:\Users\lifeng\.claude\CLAUDE.md
+✅ [DSH] 创建成功: C:\Users\lifeng\.dsh\AGENTS.md
 
 📊 执行结果:
-  ✅ 成功: 5
+  ✅ 成功: 6
   ⏭️  跳过: 0
   ❌ 失败: 0
 
@@ -413,6 +419,7 @@ Codex     ✅   AGENTS.md   AGENTS.md
 Pi Agent  ✅   AGENTS.md   AGENTS.md
 ZCode     ✅   AGENTS.md   AGENTS.md
 Claude    ✅   CLAUDE.md   AGENTS.md
+DSH       ✅   AGENTS.md   AGENTS.md
 
 ✨ 完成！现在所有工具都共享同一个 AGENTS.md 配置文件。
 ```
@@ -427,9 +434,10 @@ Claude    ✅   CLAUDE.md   AGENTS.md
 ✅ [Pi Agent] 创建成功: /Users/lifeng/.pi/agent/AGENTS.md
 ✅ [ZCode] 创建成功: /Users/lifeng/.zcode/AGENTS.md
 ✅ [Claude] 创建成功: /Users/lifeng/.claude/CLAUDE.md
+✅ [DSH] 创建成功: /Users/lifeng/.dsh/AGENTS.md
 
 📊 执行结果:
-  ✅ 成功: 5
+  ✅ 成功: 6
   ⏭️  跳过: 0
   ❌ 失败: 0
 
@@ -442,6 +450,7 @@ Codex           ✅     AGENTS.md       AGENTS.md
 Pi Agent        ✅     AGENTS.md       AGENTS.md
 ZCode           ✅     AGENTS.md       AGENTS.md
 Claude          ✅     CLAUDE.md       AGENTS.md
+DSH             ✅     AGENTS.md       AGENTS.md
 
 ✨ 完成！现在所有工具都共享同一个 AGENTS.md 配置文件。
 ```
